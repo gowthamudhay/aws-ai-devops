@@ -1,0 +1,13 @@
+.venv/
+.git/
+.github/
+__pycache__/
+*.pyc
+*.log
+.env
+.env.*
+terraform/
+*.pem
+*.key
+application/test_app.py
+README.md
