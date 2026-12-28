@@ -1,1 +1,2 @@
 # Python standard library only for Phase 1.
+gunicorn>=23.0.0,<26
